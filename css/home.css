@@ -1,0 +1,24 @@
+.hero {
+    margin-top: 40px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    color: #4b5563;
+    margin-bottom: 20px;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.mods-section h2 {
+    margin-top: 20px;
+}

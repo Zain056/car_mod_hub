@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sign Up - Car Mods Hub</title>
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+<header>
+    <nav class="navbar">
+        <div class="logo">
+    <a href="index.html">
+        <img src="img/logo.svg" alt="Car Mods Hub logo" class="logo-img">
+    </a>
+</div>
+        <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="view_mods.html">View Mods</a></li>
+    <li><a href="add_mod.html">Add Mod</a></li>
+    <li id="navAdmin"><a href="admin_dashboard.php">Admin</a></li>
+
+    <li id="navLogin"><a href="login.html">Login</a></li>
+    <li id="navSignup"><a href="signup.html">Sign Up</a></li>
+    <li id="navLogout"><a href="php/routes/logout.php">Logout</a></li>
+</ul>
+    </nav>
+</header>
+
+<main class="container form-container">
+    <h2>Create Account</h2>
+    <div id="flashMessage" class="flash-message"></div>
+
+    <form id="signupForm" action="php/routes/signup_process.php" method="POST"
+          onsubmit="return validateSignupForm();">
+        <div class="form-group">
+            <label for="signupName">Name</label>
+            <input type="text" id="signupName" name="name" required>
+        </div>
+
+        <div class="form-group">
+            <label for="signupEmail">Email</label>
+            <input type="email" id="signupEmail" name="email" required>
+        </div>
+
+        <div class="form-group">
+            <label for="signupPassword">Password</label>
+            <input type="password" id="signupPassword" name="password" required>
+        </div>
+
+        <div class="form-group">
+            <label for="signupPasswordConfirm">Confirm Password</label>
+            <input type="password" id="signupPasswordConfirm" required>
+        </div>
+
+        <button type="submit" class="btn">Sign Up</button>
+        <p class="form-footer">
+            Already have an account? <a href="login.html">Login</a>
+        </p>
+    </form>
+</main>
+
+<script src="js/validation.js"></script>
+<script src="js/ui.js"></script>
+</body>
+</html>

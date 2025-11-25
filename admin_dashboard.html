@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Dashboard - Car Mods Hub</title>
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+<header>
+    <nav class="navbar">
+        <div class="logo">
+    <a href="index.html">
+        <img src="img/logo.svg" alt="Car Mods Hub logo" class="logo-img">
+    </a>
+</div>
+        <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="view_mods.html">View Mods</a></li>
+    <li><a href="add_mod.html">Add Mod</a></li>
+    <li id="navAdmin"><a href="admin_dashboard.php">Admin</a></li>
+
+    <li id="navLogin"><a href="login.html">Login</a></li>
+    <li id="navSignup"><a href="signup.html">Sign Up</a></li>
+    <li id="navLogout"><a href="php/routes/logout.php">Logout</a></li>
+</ul>
+</header>
+
+<main class="container">
+    <h2>Admin Dashboard</h2>
+    <p class="hint">Basic statistics of the system.</p>
+
+    <div id="adminStats" class="dashboard-grid">
+        <div class="stat-card">
+            <h3>Total Users</h3>
+            <p id="totalUsers">-</p>
+        </div>
+        <div class="stat-card">
+            <h3>Total Modifications</h3>
+            <p id="totalMods">-</p>
+        </div>
+    </div>
+</main>
+
+<script src="js/ui.js"></script>
+</body>
+</html>

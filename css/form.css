@@ -1,0 +1,38 @@
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin: 8px 0 5px;
+    font-weight: 500;
+}
+
+input, textarea {
+    padding: 10px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+    outline: none;
+}
+
+input:focus, textarea:focus {
+    border-color: #0059ff;
+}
+
+textarea {
+    resize: vertical;
+    height: 120px;
+}
+
+.error-text {
+    color: red;
+    font-size: 13px;
+    margin-top: 3px;
+}
+.form-container {
+    max-width: 420px;
+}
+
+.form-container h2 {
+    margin-bottom: 15px;
+}
